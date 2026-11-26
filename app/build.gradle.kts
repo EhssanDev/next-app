@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "dev.ehssan.album"
+    namespace = "dev.ehssan.browser"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "dev.ehssan.album"
+        applicationId = "dev.ehssan.browser"
         minSdk = 29
         targetSdk = 34
         versionCode = 1

@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "Album"
+rootProject.name = "KiosksBrowser"
 include(":app")

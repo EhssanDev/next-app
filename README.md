@@ -1,4 +1,4 @@
-# Album
+# Kiosks Browser
 
-A classic photo album / notebook for Android: leather cover, realistic page curl,
-text and photos you can move, scale and rotate on each page.
+A light Android browser on the system WebView: Google search from the address bar,
+biometric/PIN lock, and a vault of hidden tabs (long-press the tabs button).
