@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Page block (right and bottom edges) -->
+    <path
+        android:fillColor="#EFE4C8"
+        android:pathData="M36,26H80A3,3 0 0 1 83,29V81A3,3 0 0 1 80,84H36Z" />
+    <path
+        android:pathData="M81,30V80M78.5,30V80"
+        android:strokeColor="#CDBF9C"
+        android:strokeLineCap="round"
+        android:strokeWidth="0.8" />
+
+    <!-- Leather cover -->
+    <path
+        android:fillColor="#7A4630"
+        android:pathData="M30,24H74A4,4 0 0 1 78,28V78A4,4 0 0 1 74,82H30A4,4 0 0 1 26,78V28A4,4 0 0 1 30,24Z" />
+    <!-- Spine -->
+    <path
+        android:fillColor="#4E2A18"
+        android:pathData="M30,24H38V82H30A4,4 0 0 1 26,78V28A4,4 0 0 1 30,24Z" />
+    <path
+        android:pathData="M38,24V82"
+        android:strokeColor="#2E180E"
+        android:strokeWidth="1" />
+
+    <!-- Gold frame -->
+    <path
+        android:pathData="M44,34H70V56H44Z"
+        android:strokeColor="#E2C275"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.8" />
+    <path
+        android:pathData="M47,37H67V53H47Z"
+        android:strokeColor="#E2C275"
+        android:strokeWidth="0.8" />
+    <!-- Gold lines -->
+    <path
+        android:pathData="M46,65H68"
+        android:strokeColor="#E2C275"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.5" />
+    <path
+        android:pathData="M51,70H63"
+        android:strokeColor="#E2C275"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.5" />
+</vector>
